@@ -1,0 +1,6 @@
+path: /Users/alyonakuzmina/Desktop/YOLOv8 детекция собственная
+train: images/train
+val: images/val
+
+nc: 2
+names: ['pen', 'pencil']
